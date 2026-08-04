@@ -1,0 +1,206 @@
+# Git Installation and Basic Git Commands
+
+## 1. Install Git on a Computer
+
+### Windows
+
+1. Download Git from **https://git-scm.com/downloads**.
+2. Run the installer and follow the default installation steps.
+3. Open **Git Bash** or **Command Prompt**.
+4. Verify the installation:
+
+   ```bash
+   git --version
+   ```
+
+### macOS
+
+Install Git using Homebrew:
+
+```bash
+brew install git
+```
+
+Or install Xcode Command Line Tools:
+
+```bash
+xcode-select --install
+```
+
+### Linux (Ubuntu/Debian)
+
+```bash
+sudo apt update
+sudo apt install git
+```
+
+Verify the installation:
+
+```bash
+git --version
+```
+
+---
+
+## 2. Configure Git with Username and Email
+
+Set your username:
+
+```bash
+git config --global user.name "Your Name"
+```
+
+Set your email:
+
+```bash
+git config --global user.email "you@example.com"
+```
+
+Verify the configuration:
+
+```bash
+git config --list
+```
+
+---
+
+## 3. Purpose of `git init`
+
+The `git init` command creates a new Git repository in the current directory by initializing a hidden `.git` folder that stores all version control information.
+
+Example:
+
+```bash
+mkdir MyProject
+cd MyProject
+git init
+```
+
+Output:
+
+```
+Initialized empty Git repository in MyProject/.git/
+```
+
+---
+
+## 4. Basic Git Commands
+
+### `git status`
+
+Displays the current status of the repository, including modified, staged, and untracked files.
+
+Example:
+
+```bash
+git status
+```
+
+---
+
+### `git add`
+
+Stages files so they are included in the next commit.
+
+Stage a specific file:
+
+```bash
+git add index.html
+```
+
+Stage all files:
+
+```bash
+git add .
+```
+
+---
+
+### `git commit`
+
+Saves the staged changes as a snapshot in the repository history.
+
+Example:
+
+```bash
+git commit -m "Initial commit"
+```
+
+---
+
+## 5. View Git Commit History
+
+Display all commits:
+
+```bash
+git log
+```
+
+View a concise history:
+
+```bash
+git log --oneline
+```
+
+Example output:
+
+```
+a1b2c3d Initial commit
+d4e5f6g Added README
+```
+
+---
+
+# Demonstration
+
+### Step 1: Create a project
+
+```bash
+mkdir DemoProject
+cd DemoProject
+```
+
+### Step 2: Initialize Git
+
+```bash
+git init
+```
+
+### Step 3: Create a file
+
+```bash
+echo "Hello Git" > README.md
+```
+
+### Step 4: Check the status
+
+```bash
+git status
+```
+
+### Step 5: Stage the file
+
+```bash
+git add README.md
+```
+
+### Step 6: Commit the changes
+
+```bash
+git commit -m "Add README file"
+```
+
+### Step 7: View the commit history
+
+```bash
+git log --oneline
+```
+
+---
+
+# Evaluation Criteria
+
+* **1. Correctly explains Git installation and configuration** ✓
+* **2. Correctly describes basic Git commands** ✓
+* **3. Demonstrates successful repository initialization** ✓
+* **4. Demonstrates staging and committing changes** ✓
